@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Video Project</title>
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <section class="video-container">
+      <video
+        class="video"
+        muted
+        loop
+        playsinline
+        poster="https://picsum.photos/seed/videoposter/1600/900"
+      >
+        <source
+          src="https://interactive-examples.mdn.mozilla.net/media/cc0-videos/flower.mp4"
+          type="video/mp4"
+        />
+      </video>
+      <div class="preloader">
+        <div class="loader"></div>
+      </div>
+      <div class="banner">
+        <h1>video project</h1>
+        <p>a video background with a preloader and play / pause controls</p>
+        <div class="button-container">
+          <button class="btn play-btn">
+            <i class="fas fa-play"></i>
+            play
+          </button>
+          <button class="btn pause-btn hide">
+            <i class="fas fa-pause"></i>
+            pause
+          </button>
+        </div>
+      </div>
+    </section>
+    <script src="app.js"></script>
+  </body>
+</html>
